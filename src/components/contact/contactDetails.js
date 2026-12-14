@@ -35,7 +35,7 @@ const details = [
     },
     {
         id:6,
-        href:'https://www.instagram.com/deepanjal.jpg?igsh=MWplN2N4eTBrYWdhaA==',
+        href:'https://www.instagram.com/deepanjal.jpg/',
         icon: FaInstagram,
         name: 'Instagram'
     },

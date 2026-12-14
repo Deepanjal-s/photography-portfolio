@@ -1,8 +1,9 @@
-import { photos } from '../gallery/galleryContent'
+import { series } from '../gallery/galleryContent'
 import './hero.css'
 
 export default function Hero() {
-  const cover = photos[0]
+  const featured = series[0]
+  const cover = featured.photos[0]
 
   return (
     <section className="hero-section page-width" aria-labelledby="hero-heading">
@@ -27,7 +28,7 @@ export default function Hero() {
         />
         <figcaption>
           <span>{cover.title}</span>
-          <a href="#gallery">From Mountain Light <span aria-hidden="true">↗</span></a>
+          <a href={`#${featured.id}`}>From {featured.title} <span aria-hidden="true">↗</span></a>
         </figcaption>
       </figure>
     </section>

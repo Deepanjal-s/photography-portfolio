@@ -1,7 +1,5 @@
 import { useRef, useState } from 'react'
-import { photos } from './galleryContent'
-
-export default function Images() {
+export default function Images({ photos, viewerId }) {
   const viewer = useRef(null)
   const [currentIndex, setCurrentIndex] = useState(0)
   const current = photos[currentIndex]
@@ -48,7 +46,7 @@ export default function Images() {
       <dialog
         ref={viewer}
         className="photo-viewer"
-        aria-labelledby="viewer-title"
+        aria-labelledby={`${viewerId}-viewer-title`}
         onKeyDown={handleViewerKeys}
       >
         <div className="viewer-header">
@@ -60,7 +58,7 @@ export default function Images() {
         <figure className="viewer-figure">
           <img src={current.src} alt={current.alt} width={current.width} height={current.height} loading="lazy" />
           <figcaption className="viewer-caption" aria-live="polite">
-            <h3 id="viewer-title">{current.title}</h3>
+            <h3 id={`${viewerId}-viewer-title`}>{current.title}</h3>
           </figcaption>
         </figure>
         <div className="viewer-controls">

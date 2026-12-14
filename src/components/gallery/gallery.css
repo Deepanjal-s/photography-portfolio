@@ -2,6 +2,10 @@
   padding-block: clamp(65px, 10vw, 142px);
 }
 
+.gallery-series + .gallery-series {
+  margin-top: clamp(65px, 10vw, 142px);
+}
+
 .gallery-intro {
   display: flex;
   gap: 22px;

@@ -28,6 +28,12 @@
   line-height: 1.7;
 }
 
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.6rem;
+}
+
 .contact-inner .text-link {
   margin-top: .8rem;
 }

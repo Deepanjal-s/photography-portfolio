@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './contact.css'
 
 const email = 'deepanjalshukla720@gmail.com'
+const instagramMessage = 'https://ig.me/m/deepanjal.jpg'
 
 export default function Contact() {
   const [draftRequested, setDraftRequested] = useState(false)
@@ -25,7 +26,10 @@ export default function Contact() {
           <p className="eyebrow">Work with me</p>
           <h2 id="contact-heading" className="section-heading">Want a portfolio <em>like this?</em></h2>
           <p>I design and build websites for photographers. Tell me what you shoot and what you’d like your site to do.</p>
-          <a className="text-link" href={`mailto:${email}`}>Email me directly <span aria-hidden="true">↗</span></a>
+          <div className="contact-links">
+            <a className="text-link" href={`mailto:${email}`}>Email me directly <span aria-hidden="true">↗</span></a>
+            <a className="text-link" href={instagramMessage} target="_blank" rel="noopener noreferrer">Message me on Instagram <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <form className="contact-form" onSubmit={openEmailDraft} onChange={() => setDraftRequested(false)}>
           <label>

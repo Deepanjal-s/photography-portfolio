@@ -1,16 +1,28 @@
-# React + Vite
+# Deepanjal Shukla | Photography
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Nature and landscape photography portfolio, built with React and Vite.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+`npm run build` writes the static site to `dist/`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Add photographs
 
-## Expanding the Oxlint configuration
+Photos live in `public/photographs/`, two WebP files per photo:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `<id>.webp`, 1680 px on the long edge (about 100 to 300 KB)
+- `<id>-small.webp`, 720 px on the long edge (about 10 to 80 KB)
+
+Then add the photo to a series in `src/components/gallery/galleryContent.js` with a
+title, alt text and a short note. A new series is a new entry in the `series` list;
+the page shows it as its own section, and the photo count updates by itself.
+
+## Contact
+
+The contact form opens an email draft to the inbox in `src/components/contact/contact.jsx`.
+Social links are in `src/components/contact/contactDetails.js`.
